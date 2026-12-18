@@ -1,0 +1,44 @@
+providers:
+  groq:
+    enabled: true
+    priority: 10
+    env_key: GROQ_API_KEY
+    base_url: https://api.groq.com/openai/v1
+    daily_limit: 14400
+  gemini:
+    enabled: true
+    priority: 20
+    env_key: GEMINI_API_KEY
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai
+    daily_limit: 1500
+  openrouter:
+    enabled: true
+    priority: 30
+    env_key: OPENROUTER_API_KEY
+    base_url: https://openrouter.ai/api/v1
+    daily_limit: 50
+  nvidia_nim:
+    enabled: true
+    priority: 40
+    env_key: NVIDIA_NIM_API_KEY
+    base_url: https://integrate.api.nvidia.com/v1
+    daily_limit: 1000
+  cloudflare:
+    enabled: true
+    priority: 50
+    env_key: CLOUDFLARE_API_TOKEN
+    daily_limit: 10000
+
+task_models:
+  fast:
+    groq: llama-3.1-8b-instant
+    gemini: gemini-2.0-flash
+    openrouter: meta-llama/llama-3.1-8b-instruct:free
+    nvidia_nim: meta/llama-3.1-8b-instruct
+    cloudflare: "@cf/meta/llama-3.1-8b-instruct"
+  large:
+    groq: llama-3.3-70b-versatile
+    gemini: gemini-2.0-flash
+    openrouter: meta-llama/llama-3.3-70b-instruct:free
+    nvidia_nim: meta/llama-3.3-70b-instruct
+    cloudflare: "@cf/meta/llama-3.3-70b-instruct"

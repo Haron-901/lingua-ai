@@ -1,0 +1,11 @@
+[
+  {"code": "en", "name": "English", "direction": "ltr", "stt_code": "en", "tts_voice": "", "beta": false},
+  {"code": "ar", "name": "Arabic", "direction": "rtl", "stt_code": "ar", "tts_voice": "", "beta": false},
+  {"code": "es", "name": "Spanish", "direction": "ltr", "stt_code": "es", "tts_voice": "", "beta": false},
+  {"code": "fr", "name": "French", "direction": "ltr", "stt_code": "fr", "tts_voice": "", "beta": false},
+  {"code": "de", "name": "German", "direction": "ltr", "stt_code": "de", "tts_voice": "", "beta": false},
+  {"code": "tr", "name": "Turkish", "direction": "ltr", "stt_code": "tr", "tts_voice": "", "beta": false},
+  {"code": "it", "name": "Italian", "direction": "ltr", "stt_code": "it", "tts_voice": "", "beta": false},
+  {"code": "ru", "name": "Russian", "direction": "ltr", "stt_code": "ru", "tts_voice": "", "beta": false}
+]
+

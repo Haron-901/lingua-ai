@@ -1,0 +1,8 @@
+{
+  "app": {
+    "name": "LinguaAI",
+    "tagline": "Learn with an AI tutor",
+    "health": "Backend status",
+    "language": "Language"
+  }
+}
